@@ -1,0 +1,3 @@
+Forest ground heights: derived from GEDTM30 v1.2 (Ho, Y. F., Grohmann, C. H., Lindsay, J., Reuter, H. I., Parente, L., Witjes, M., & Hengl, T. (2025). GEDTM30: Global ensemble digital terrain model at 30 m and derived multiscale terrain variables. PeerJ, 13, e19673), OpenGeoHub, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Changes: converted to height differences from Copernicus GLO-30 in whole metres, rounded up.
+Terrain: Copernicus GLO-30 DEM (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA.

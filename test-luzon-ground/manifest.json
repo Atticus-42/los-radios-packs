@@ -1,0 +1,40 @@
+{
+ "region": "test-luzon-ground",
+ "kind": "ground",
+ "name": "Test — Central Luzon, forest ground heights",
+ "version": "2026-12-01",
+ "bbox": [
+  120,
+  14,
+  122,
+  16
+ ],
+ "seaTiles": [],
+ "files": [
+  {
+   "path": "bare/N14E120.drp",
+   "bytes": 2088140,
+   "sha256": "81314577e72d7ffaccddb42575804c58c063d756bef0e3e33cf08a00d334f14f"
+  },
+  {
+   "path": "bare/N14E121.drp",
+   "bytes": 4107062,
+   "sha256": "e7a965be2ddc66eb766d467b2c376828b35508305685ad393c3a28dfcd81ea6d"
+  },
+  {
+   "path": "bare/N15E120.drp",
+   "bytes": 4083615,
+   "sha256": "011229ed022a63b4afb4a25d4a26aac517445e029e4b7565c190cc3970fa7a9e"
+  },
+  {
+   "path": "bare/N15E121.drp",
+   "bytes": 3308932,
+   "sha256": "d0c496122a295d649f118e8153c2e96903da5261bc3113f1b2cedf9890c647a1"
+  },
+  {
+   "path": "bare/ATTRIBUTION.txt",
+   "bytes": 606,
+   "sha256": "8c3c7b3490f462f8964a12303983cf86c09236f4832602e5269740e1e8ee7253"
+  }
+ ]
+}
