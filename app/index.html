@@ -10,10 +10,46 @@
     <link rel="apple-touch-icon" href="/los-radios-packs/app/apple-touch-icon.png" sizes="180x180" />
     <link rel="manifest" href="/los-radios-packs/app/manifest.webmanifest" />
     <title>Los Radios</title>
-    <script type="module" crossorigin src="/los-radios-packs/app/assets/index-wev3zsqC.js"></script>
-    <link rel="stylesheet" crossorigin href="/los-radios-packs/app/assets/index-BqF1f84W.css">
+    <style>
+      #boot { position: fixed; inset: 0; z-index: 59; display: flex; flex-direction: column; align-items: center; background: var(--bg); padding: calc(env(safe-area-inset-top, 0px) + 16px) 16px calc(20px + env(safe-area-inset-bottom, 0px)); }
+      #boot .bm { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; }
+      #boot svg { width: 132px; height: 123px; }
+      #boot svg > * { stroke: var(--logo-line); stroke-width: 7; stroke-linejoin: round; stroke-linecap: round; }
+      #boot .logo-body { fill: var(--logo-body); } #boot .logo-straw { fill: var(--logo-straw); } #boot .logo-lcd { fill: var(--logo-lcd); }
+      #boot svg .logo-band { fill: var(--logo-band); stroke: none; } #boot svg .logo-gem { fill: var(--logo-gem); stroke: none; }
+      #boot svg .logo-thin { fill: none; stroke-width: 4; } #boot svg .logo-keys { fill: none; stroke-width: 6; }
+      #boot p { margin: 0; }
+      #boot .bw { font-family: "Fraunces", serif; font-weight: 600; font-size: 40px; letter-spacing: -1px; line-height: 1; color: var(--ink); }
+      #boot .bt { font-size: 16px; line-height: 1.25; color: var(--ink); text-align: center; }
+      #boot .bc { font-family: var(--font-mono); font-size: 9px; letter-spacing: 1.2px; color: var(--sub); white-space: nowrap; }
+      [data-mode="red"] #boot .bc { color: var(--ink); }
+    </style>
+    <script type="module" crossorigin src="/los-radios-packs/app/assets/index-BY6lnmXU.js"></script>
+    <link rel="stylesheet" crossorigin href="/los-radios-packs/app/assets/index-BPsbez_-.css">
   </head>
   <body>
+    <!-- The opening screen while the app's code loads; the app shows the same screen once it runs and then removes this (main.ts). -->
+    <div id="boot" aria-hidden="true">
+      <div class="bm">
+        <svg viewBox="84 96 264 246" aria-hidden="true">
+            <path class="logo-body" d="M151 194 L147 113 Q147 103 155 103 Q163 103 163 113 L166 183 M166 185 Q178 118 198 119 Q214 113 255 173 M159 225 Q147 226 147 241 L147 319 Q147 334 162 334 L267 334 Q281 334 281 319 L281 237 Q281 222 267 222 Z" />
+            <path class="logo-straw" d="M166 187 Q178 124 194 120 Q213 111 257 177 L251 200Z" />
+            <path class="logo-band" d="M174 159Q207 159 239 153L255 175L168 193Z" />
+            <path class="logo-gem" d="M188 170l7-8 8 6-7 8z M222 164l7-8 8 6-7 8z" />
+            <path class="logo-body" d="M159 223H267Q281 223 281 239V319Q281 334 267 334H162Q147 334 147 319V241Q147 226 159 223Z" />
+            <path class="logo-straw" d="M92 205 Q94 189 160 185 Q225 179 298 153 Q326 144 337 157 Q348 173 323 205 Q298 231 249 239 Q180 252 119 239 Q92 232 92 205Z" />
+            <path class="logo-band" d="M97 201Q177 200 298 160Q325 151 334 160L333 169Q240 212 101 220Z" />
+            <path class="logo-gem" d="M119 205l7-8 8 6-7 8z M164 197l7-8 8 6-7 8z M211 184l7-8 8 6-7 8z M260 168l7-8 8 6-7 8z M307 158l7-8 8 6-7 8z" />
+            <path class="logo-thin" d="M103 226Q204 229 331 182" />
+            <rect class="logo-lcd" x="166" y="255" width="94" height="24" rx="3" />
+            <path class="logo-keys" d="M170 293h18m16 0h18m16 0h18 M170 308h18m16 0h18m16 0h18" />
+          </svg>
+        <p class="bw">Los Radios</p>
+        <p class="bt">Radio line of sight, offline.</p>
+      </div>
+      <p class="bc">MADE BY 1LT ERIC JAN B INTOY (SC) PA</p>
+    </div>
+    <script>requestAnimationFrame(function(){requestAnimationFrame(function(){window.__losBootAt=performance.now()})})</script>
     <div id="app"></div>
   </body>
 </html>
