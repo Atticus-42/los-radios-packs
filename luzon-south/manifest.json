@@ -1,0 +1,169 @@
+{
+ "region": "luzon-south",
+ "name": "South Luzon",
+ "version": "2026-12-02",
+ "bbox": [
+  120.5,
+  12.5,
+  124.5,
+  14.6
+ ],
+ "seaTiles": [],
+ "files": [
+  {
+   "path": "terrain/N12E120.lrt",
+   "bytes": 1498485,
+   "sha256": "695434ead3eb98bd949fe4c417b112d9c8416151067175f735f63521997c3782"
+  },
+  {
+   "path": "terrain/N12E121.lrt",
+   "bytes": 4057501,
+   "sha256": "95846de72b8d122ad6774da4f470b45bfbafea8adddb627b2b60c7f3d6a0324b"
+  },
+  {
+   "path": "terrain/N12E122.lrt",
+   "bytes": 1230699,
+   "sha256": "e656632614555400b64ea694691a8f55f4c8413fa5b71cb534ea37765c053fd3"
+  },
+  {
+   "path": "terrain/N12E123.lrt",
+   "bytes": 3120839,
+   "sha256": "0b6b0f3b1d2eb5c5058d50d743f8d60747d3ce45e6bb2f2e70d4c4c239d69c48"
+  },
+  {
+   "path": "terrain/N12E124.lrt",
+   "bytes": 3978729,
+   "sha256": "71e76e89ff309d33c172d3dfdff5961b89fe9d53ebeb3733080206bab112c380"
+  },
+  {
+   "path": "terrain/N13E120.lrt",
+   "bytes": 3542209,
+   "sha256": "d3f23c93116d4107142cbd2d1f7a12f03acd14870cb1a3b6790175d5044b63b5"
+  },
+  {
+   "path": "terrain/N13E121.lrt",
+   "bytes": 4035767,
+   "sha256": "b8fed0693fd388c36ff69e522b836cf8b7c29449dc39ecc6d9da8bb965d1d860"
+  },
+  {
+   "path": "terrain/N13E122.lrt",
+   "bytes": 3771704,
+   "sha256": "ab3fa61e6626a3e880fe3659b2b6e41dccaa47b077055a8207f4cbcb803d661e"
+  },
+  {
+   "path": "terrain/N13E123.lrt",
+   "bytes": 5254812,
+   "sha256": "00e90af88ba74a40ee75e857be25dbeead45875ea7c03b61fef9e789b6d342ab"
+  },
+  {
+   "path": "terrain/N13E124.lrt",
+   "bytes": 1625466,
+   "sha256": "9848fab41e304bf4ecb07b330496f03e77353b7f8ee6f394cc9e7c8e38aaae79"
+  },
+  {
+   "path": "terrain/N14E120.lrt",
+   "bytes": 3598406,
+   "sha256": "84e73eed929a11c08f2cf55150d2ceb1596e58bf3dfcc8718c7629a9bd55fd49"
+  },
+  {
+   "path": "terrain/N14E121.lrt",
+   "bytes": 6623783,
+   "sha256": "468abcc5ef4ea8455ce5e481a91d1b18e6a24793d633dd9b21160e87629be003"
+  },
+  {
+   "path": "terrain/N14E122.lrt",
+   "bytes": 2235809,
+   "sha256": "49f54929e00c9b4e6b45ff07a840713f74e2555b3700b0dfb70687d6c51fa107"
+  },
+  {
+   "path": "terrain/N14E123.lrt",
+   "bytes": 120323,
+   "sha256": "02e589d3a57ab6f27c8c2a1840b7a356aa7c641985ef684ece067ae684365639"
+  },
+  {
+   "path": "terrain/N14E124.lrt",
+   "bytes": 116488,
+   "sha256": "2e82f729df2774370a33fcbca4b5e5c3ba611ab4f6bab00fa098595e89101fc6"
+  },
+  {
+   "path": "landcover/N12E120.lcv",
+   "bytes": 34101,
+   "sha256": "ed9f9b38095421b6cacdef234a984e6e29046f8b58b730bef680b78dc479a80d"
+  },
+  {
+   "path": "landcover/N12E121.lcv",
+   "bytes": 63491,
+   "sha256": "5c7753d4b3e00e66df9e7a1798298d6f3e75cae0a751c44d6e53aa0bf984171d"
+  },
+  {
+   "path": "landcover/N12E122.lcv",
+   "bytes": 17517,
+   "sha256": "0d6d7c6fddc21c1d24a2afb5ad7b6f75d12e09670c47554ff0564726303e1358"
+  },
+  {
+   "path": "landcover/N12E123.lcv",
+   "bytes": 72335,
+   "sha256": "cd151f6e6fa857a6a1c5b711e9bc2a5ab4a10a55cfc923cb45838e7e2c4c6bd0"
+  },
+  {
+   "path": "landcover/N12E124.lcv",
+   "bytes": 39923,
+   "sha256": "c57021ceef2433a41209607387c648675c8b7204cf4290424d41e17a674be6e5"
+  },
+  {
+   "path": "landcover/N13E120.lcv",
+   "bytes": 60919,
+   "sha256": "4f3cecb7f210c191dbe1fdd030659a53ae5922c68ae849d9f87c093713592ca3"
+  },
+  {
+   "path": "landcover/N13E121.lcv",
+   "bytes": 77446,
+   "sha256": "f9eb11a504251c5c00d7f8ab0e2deefff0c71c530fa08e29f17e3faf137014d2"
+  },
+  {
+   "path": "landcover/N13E122.lcv",
+   "bytes": 52709,
+   "sha256": "3ef6b4f377bd31fec156ff0df3ade2a4fbc1a406b98c92af1a932fe1c67bf638"
+  },
+  {
+   "path": "landcover/N13E123.lcv",
+   "bytes": 96124,
+   "sha256": "a1ea8099a2a6b82f22b79467f96dfb0ac9869d21cd0cbbbd69540625c6688701"
+  },
+  {
+   "path": "landcover/N13E124.lcv",
+   "bytes": 16124,
+   "sha256": "759c67dcfa27dc780d2838def5ba2b5fad11679d50b6996d6aaba6d7f87fed7a"
+  },
+  {
+   "path": "landcover/N14E120.lcv",
+   "bytes": 112513,
+   "sha256": "a375825b73205a547b6c774ab270aeee1f77589e2eaf5dd2f5de5cfca2d0560d"
+  },
+  {
+   "path": "landcover/N14E121.lcv",
+   "bytes": 92805,
+   "sha256": "b3125e2aa97d84014aefc26be0ec22ba614b8c2173061266014e705a52aece30"
+  },
+  {
+   "path": "landcover/N14E122.lcv",
+   "bytes": 36031,
+   "sha256": "a1853c5135f79e8d29475d020f7b2c0c9516af63263d145b345418b436455efa"
+  },
+  {
+   "path": "landcover/N14E123.lcv",
+   "bytes": 7476,
+   "sha256": "f3bcd5404b0f398bcb7cc1d885c54967f5589b22b7b6f8109c47be752ef2d4b7"
+  },
+  {
+   "path": "landcover/N14E124.lcv",
+   "bytes": 3434,
+   "sha256": "7994b1d4161cf291d8c83c15eea6ab87208181ecc16a882ce1ef075de9395e90"
+  },
+  {
+   "path": "topo.pmtiles",
+   "bytes": 48856906,
+   "sha256": "f2707c5b02ad437a1aa9c88375d10b3cf722e779b284323aa3f2ecfe3eb663cf"
+  }
+ ]
+}
