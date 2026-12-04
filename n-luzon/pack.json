@@ -1,0 +1,363 @@
+{
+ "region": "n-luzon",
+ "name": "North Luzon",
+ "version": "2026-12-04",
+ "bbox": [
+  119.5,
+  15.5,
+  122.6,
+  21.2
+ ],
+ "seaTiles": [
+  "N17E119",
+  "N18E119",
+  "N19E119",
+  "N19E120",
+  "N20E119",
+  "N20E120",
+  "N21E119",
+  "N21E122"
+ ],
+ "noLandCover": [
+  "N18E119",
+  "N19E119",
+  "N20E119"
+ ],
+ "files": [
+  {
+   "path": "terrain/N15E119.lrt",
+   "bytes": 617147,
+   "sha256": "db51bda71c4490faa4fdf4fa494637087e8ae25138544ca99b3676be5c4ea629"
+  },
+  {
+   "path": "terrain/N15E120.lrt",
+   "bytes": 7124040,
+   "sha256": "436c907c46860c5c0e3dc08d1e2ccf7d7a42318a09a727923d2c1f2a2fe51234"
+  },
+  {
+   "path": "terrain/N15E121.lrt",
+   "bytes": 5763737,
+   "sha256": "79114f7e9e8d632b457ccfe64a55a1aeedc11125f60b6ed7e4c18cb74540e761"
+  },
+  {
+   "path": "terrain/N15E122.lrt",
+   "bytes": 11048,
+   "sha256": "396e43ee66938e108572b8ab5f6137e8c82803862ec3103adabfe15aee655928"
+  },
+  {
+   "path": "terrain/N16E119.lrt",
+   "bytes": 647525,
+   "sha256": "0f3b9840eed2e7505bb59c90b43dd6c889172ad8b411341e1e65e06b2c86bed1"
+  },
+  {
+   "path": "terrain/N16E120.lrt",
+   "bytes": 8082586,
+   "sha256": "5ddce424585620c38b3229d670233f09c11b6a1a46f6285cb69ae93823b61a8e"
+  },
+  {
+   "path": "terrain/N16E121.lrt",
+   "bytes": 9912064,
+   "sha256": "345968c707ac3aba6bca0bb9f601966576801af945935524c9978dfa3832a510"
+  },
+  {
+   "path": "terrain/N16E122.lrt",
+   "bytes": 3266947,
+   "sha256": "65620c343eaa7a3edc3ea5ce40b46d05fe8db0b0592533e78b9f904c4d66f537"
+  },
+  {
+   "path": "terrain/N17E120.lrt",
+   "bytes": 6893418,
+   "sha256": "420ca97d1f5eb566377eafe6e71e01709a610eeb756e5e079faea0a659684ea6"
+  },
+  {
+   "path": "terrain/N17E121.lrt",
+   "bytes": 9926312,
+   "sha256": "dafa60c43acc6c48b1df35b0570dccbd8b57bc6c594e60ccff5e16112356dcbd"
+  },
+  {
+   "path": "terrain/N17E122.lrt",
+   "bytes": 3608609,
+   "sha256": "1caee6499f59acc9590db80d145d36523a4f3f84f80b3f2c75dc5d0aab452ebe"
+  },
+  {
+   "path": "terrain/N18E120.lrt",
+   "bytes": 2951566,
+   "sha256": "e3992a55109cb64c28168db52e14f61d9b9eb5ba1383078a277aedb7d161a641"
+  },
+  {
+   "path": "terrain/N18E121.lrt",
+   "bytes": 4528517,
+   "sha256": "1c28b370b2f777e01687a59bc68f46dd3aa10e48f19b9bb8f955e44891c27850"
+  },
+  {
+   "path": "terrain/N18E122.lrt",
+   "bytes": 1418391,
+   "sha256": "205ad580f13d3211acfeafde65fa481349fa391da8a88ceb13835173c337d7e3"
+  },
+  {
+   "path": "terrain/N19E121.lrt",
+   "bytes": 366866,
+   "sha256": "ecafe6975a95135407912d13add7cebc5cd236a433ce5a2b50419b148fd52b18"
+  },
+  {
+   "path": "terrain/N19E122.lrt",
+   "bytes": 2004,
+   "sha256": "ec019c9351bdfd6f77e6c1b388f2061d46f968d95bf7be079bcb9b9804b79ea9"
+  },
+  {
+   "path": "terrain/N20E121.lrt",
+   "bytes": 225488,
+   "sha256": "f9cd478f8a22e942c350b7585aa006eefb6ea0bf0fa221189f4ee87a6cb8a0c5"
+  },
+  {
+   "path": "terrain/N20E122.lrt",
+   "bytes": 22381,
+   "sha256": "e665452a01fb9f4607976013838dfcbdf380f0140f326139b0859ea4ce2de0e6"
+  },
+  {
+   "path": "terrain/N21E120.lrt",
+   "bytes": 101675,
+   "sha256": "a34fc338757126ccbc94194e039f3fc9b51b3ea9ab26de4c8c4272017bf80789"
+  },
+  {
+   "path": "terrain/N21E121.lrt",
+   "bytes": 5451,
+   "sha256": "931d9b36ff5dd9467c252b6de01ffce7650acd863e9d45b39a637f166aa85aa8"
+  },
+  {
+   "path": "landcover/N15E119.lcv",
+   "bytes": 24438,
+   "sha256": "9eebedc0a5d732c163bc137cd7227c33f75e293f7c193eb39ba7ab3e2647786b"
+  },
+  {
+   "path": "landcover/N15E120.lcv",
+   "bytes": 215221,
+   "sha256": "ece19d82e122d36eb442cad31cee3251fe9ad7c6cd93876cf9795eb8dc9d19b3"
+  },
+  {
+   "path": "landcover/N15E121.lcv",
+   "bytes": 75021,
+   "sha256": "edb9a5af451a2e808632f650ee7325d5692feffa75bdad791f6804448c2739e4"
+  },
+  {
+   "path": "landcover/N15E122.lcv",
+   "bytes": 2658,
+   "sha256": "5f1803b5a1c78aadb7b5a6186e6c147bbfb2154a5400bc1b02060f1e9dea2cbc"
+  },
+  {
+   "path": "landcover/N16E119.lcv",
+   "bytes": 23869,
+   "sha256": "775c32d00f1c7a4bde6376f7e100dd755fd63897b85c107f51255593fcdacd8a"
+  },
+  {
+   "path": "landcover/N16E120.lcv",
+   "bytes": 134623,
+   "sha256": "ceef5bb525af42c797e6003c4f3e4c6282619854dbc3e02df31082cfaac26e81"
+  },
+  {
+   "path": "landcover/N16E121.lcv",
+   "bytes": 173008,
+   "sha256": "9458f8606b6a637f86744f136c9ce49a383a3a2810f1c580962f087c1a402513"
+  },
+  {
+   "path": "landcover/N16E122.lcv",
+   "bytes": 25775,
+   "sha256": "3955f909cc73fe353b36b2e2630f86d8d842b0bbc6ba7a28a465732f8ab2f0e2"
+  },
+  {
+   "path": "landcover/N17E119.lcv",
+   "bytes": 75,
+   "sha256": "d8927c963e89db11801bf4f948f629607515e97fe59ea50d74f8d6f0933ed74c"
+  },
+  {
+   "path": "landcover/N17E120.lcv",
+   "bytes": 103316,
+   "sha256": "f899c50a239726633fe4d8a145caf1877d240bd8d880b71cd16584d66a880636"
+  },
+  {
+   "path": "landcover/N17E121.lcv",
+   "bytes": 170052,
+   "sha256": "d5442b3993b4c4765c6925ff57720dcb848921932ea210f0f54d7c750d5b5246"
+  },
+  {
+   "path": "landcover/N17E122.lcv",
+   "bytes": 21560,
+   "sha256": "d44ef3677e24e7124e44bdec5d38dbd8d9365383813d2ec09ed75c7533fb3e77"
+  },
+  {
+   "path": "landcover/N18E120.lcv",
+   "bytes": 50010,
+   "sha256": "3a7bf1f6bc1915a8b54b768c7679669843c65fb9d69dfb2229bf7372b4c0f4dd"
+  },
+  {
+   "path": "landcover/N18E121.lcv",
+   "bytes": 68048,
+   "sha256": "4e182f8b3bd8497abe79b7c75bf8c86751ca47c4ac57c65abf317ad5e1b64437"
+  },
+  {
+   "path": "landcover/N18E122.lcv",
+   "bytes": 13672,
+   "sha256": "e04636bed3e2b9353db1670c9856a32b3ff378cacbf4e0ff6cf854ac7ed83aba"
+  },
+  {
+   "path": "landcover/N19E120.lcv",
+   "bytes": 425,
+   "sha256": "cda1e65b5df6191c4175946031d1a5ffa03f8163b501000d28e6eed5c846bf08"
+  },
+  {
+   "path": "landcover/N19E121.lcv",
+   "bytes": 7905,
+   "sha256": "a03b359c44dd8bcdc0bd203670f92c34e385ab1d29deb18f4ca66745562602a0"
+  },
+  {
+   "path": "landcover/N19E122.lcv",
+   "bytes": 1937,
+   "sha256": "9fe843be3dc8e1b5596197377dc21afe6c53ac28b0c8f63cc02646746680a586"
+  },
+  {
+   "path": "landcover/N20E120.lcv",
+   "bytes": 75,
+   "sha256": "be5d8dbef1040357507e45cedd327d718b88ae4523fcd6a55a8e74bcf2e61833"
+  },
+  {
+   "path": "landcover/N20E121.lcv",
+   "bytes": 6965,
+   "sha256": "bbc6f091ac1eda5ff38fac4a5f6613ac280094f8902eea3664b96beb558a4af0"
+  },
+  {
+   "path": "landcover/N20E122.lcv",
+   "bytes": 2249,
+   "sha256": "220f796a453b08371ffb0f3c18e168186463a69fe8b8fe096a9e8e1be9ab0b70"
+  },
+  {
+   "path": "landcover/N21E119.lcv",
+   "bytes": 75,
+   "sha256": "368f65c6ace8b74c359892fff92eae187ca03959f8338b0af2ef60b3af149e90"
+  },
+  {
+   "path": "landcover/N21E120.lcv",
+   "bytes": 3480,
+   "sha256": "1fa43368dcead097c3fcb6f8a5522cb9543d3b2810370522bd4fddeb9b22a50b"
+  },
+  {
+   "path": "landcover/N21E121.lcv",
+   "bytes": 3111,
+   "sha256": "fcdd2a9a1b127d5159e654aade273f8f9762a5b9ff222f5c2902b367a64d01eb"
+  },
+  {
+   "path": "landcover/N21E122.lcv",
+   "bytes": 796,
+   "sha256": "a6687aedadaa6f046ff8e7094166bcebba60c876cbf8ecff74842a4b7c9f58e2"
+  },
+  {
+   "path": "forest/N15E119.lbe",
+   "bytes": 258782,
+   "sha256": "314571a70a63be9df42e0f264e89917d2132da4b845d884e8ca98c409ae14e62"
+  },
+  {
+   "path": "forest/N15E120.lbe",
+   "bytes": 2592189,
+   "sha256": "2fe3071ade0c50878f75a7f04d34f881e40fb19a18498e9f4aa4e64a596aa4e2"
+  },
+  {
+   "path": "forest/N15E121.lbe",
+   "bytes": 2919728,
+   "sha256": "8c6d5d62d7e763a65b9bf07961a2ffb0db34badbe75d4b558d387c7999d7f0c5"
+  },
+  {
+   "path": "forest/N15E122.lbe",
+   "bytes": 6078,
+   "sha256": "53e36eeef7809ff77bb9138ea8c6ede8045ea110bc8669352a3deabd0cf1e11c"
+  },
+  {
+   "path": "forest/N16E119.lbe",
+   "bytes": 300101,
+   "sha256": "8e42da325143d60a5a7e82723a2c6ccabdffe191218680e1b247097ea252fd3b"
+  },
+  {
+   "path": "forest/N16E120.lbe",
+   "bytes": 3385753,
+   "sha256": "1cb5f50f1f9181a5c5194b83591e5c5b139d3c1a2d0fca38a4026c7fec3bb43d"
+  },
+  {
+   "path": "forest/N16E121.lbe",
+   "bytes": 4277254,
+   "sha256": "84850b59cfc7a74a029f66fbfd57cb79a2ea8ab1a279810d1bf3dde28ede6b1d"
+  },
+  {
+   "path": "forest/N16E122.lbe",
+   "bytes": 1819091,
+   "sha256": "4755a71ea6c08191a0ec43970925befcdd562bb3d46bff147671b66156adb99c"
+  },
+  {
+   "path": "forest/N17E120.lbe",
+   "bytes": 3081456,
+   "sha256": "417d87f8534cc00d1e4012c6b7612af3f9009181f7e5855e257171191364a14c"
+  },
+  {
+   "path": "forest/N17E121.lbe",
+   "bytes": 4348755,
+   "sha256": "fe33f29510b03da428ba28884c22d4aa84f58a8609ba725240c37b8510b04316"
+  },
+  {
+   "path": "forest/N17E122.lbe",
+   "bytes": 1991390,
+   "sha256": "064362dc4925128fd66a3b418059fab9ababbd2412020535f2a13e5b3d48aed8"
+  },
+  {
+   "path": "forest/N18E120.lbe",
+   "bytes": 1338439,
+   "sha256": "699e78dbbedc546a03bda5a0a1ae07bc3e0ca471bf6bf2925ba1c587c43a4f79"
+  },
+  {
+   "path": "forest/N18E121.lbe",
+   "bytes": 2516307,
+   "sha256": "de41eb1f0c05ceb595c176c16fb08974f39a78b11d29a88a15570b626c0085e0"
+  },
+  {
+   "path": "forest/N18E122.lbe",
+   "bytes": 788778,
+   "sha256": "b2af3a7b5466b3beb18901f5dc2eb8a52ae2070325a64b236d1975fa6750cd3e"
+  },
+  {
+   "path": "forest/N19E121.lbe",
+   "bytes": 176743,
+   "sha256": "9fd6d19a002bd1e0c12159f2ebe2dfc186edde0e06a61499fa82b23e7c6fe32f"
+  },
+  {
+   "path": "forest/N19E122.lbe",
+   "bytes": 742,
+   "sha256": "abff776a865c393ccc30db5a9acf3dae93fdd1c90f1598d8b4dd850f6230fe86"
+  },
+  {
+   "path": "forest/N20E121.lbe",
+   "bytes": 88703,
+   "sha256": "4954894bf2c91a4765019094154b72b34fd1f9175ac9b883bc96d04e6c00aa33"
+  },
+  {
+   "path": "forest/N20E122.lbe",
+   "bytes": 7103,
+   "sha256": "da6f1b24f89391efd3ec550c70437dc58b53664fa85f8990908dc179a83d3935"
+  },
+  {
+   "path": "forest/N21E120.lbe",
+   "bytes": 51480,
+   "sha256": "3e2da568b48787b7eacb42ac7ecb131f24274cf7b1e56e004c88bf6a97cd7585"
+  },
+  {
+   "path": "forest/N21E121.lbe",
+   "bytes": 2028,
+   "sha256": "2e6cee855becd669cbded8e3b8572fa57abd80442fcbd6f1324869f0bc6ac588"
+  },
+  {
+   "path": "forest/ATTRIBUTION.txt",
+   "bytes": 473,
+   "sha256": "79957228489115c2657280115017b161833cd9f2b56bbe61a6995f7c085c7bfc"
+  },
+  {
+   "path": "topo.pmtiles",
+   "bytes": 53567663,
+   "sha256": "4ad03d02cb2cb50797eec61949a5902a39431fa6adf74a9b87e21cc8a0be3380"
+  }
+ ]
+}

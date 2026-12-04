@@ -1,0 +1,84 @@
+{
+ "region": "test-luzon",
+ "name": "Test — Central Luzon",
+ "version": "2026-12-04",
+ "bbox": [
+  120,
+  14,
+  122,
+  16
+ ],
+ "seaTiles": [],
+ "files": [
+  {
+   "path": "terrain/N14E120.lrt",
+   "bytes": 3598406,
+   "sha256": "84e73eed929a11c08f2cf55150d2ceb1596e58bf3dfcc8718c7629a9bd55fd49"
+  },
+  {
+   "path": "terrain/N14E121.lrt",
+   "bytes": 6623783,
+   "sha256": "468abcc5ef4ea8455ce5e481a91d1b18e6a24793d633dd9b21160e87629be003"
+  },
+  {
+   "path": "terrain/N15E120.lrt",
+   "bytes": 7124040,
+   "sha256": "436c907c46860c5c0e3dc08d1e2ccf7d7a42318a09a727923d2c1f2a2fe51234"
+  },
+  {
+   "path": "terrain/N15E121.lrt",
+   "bytes": 5763737,
+   "sha256": "79114f7e9e8d632b457ccfe64a55a1aeedc11125f60b6ed7e4c18cb74540e761"
+  },
+  {
+   "path": "landcover/N14E120.lcv",
+   "bytes": 112513,
+   "sha256": "a375825b73205a547b6c774ab270aeee1f77589e2eaf5dd2f5de5cfca2d0560d"
+  },
+  {
+   "path": "landcover/N14E121.lcv",
+   "bytes": 92805,
+   "sha256": "b3125e2aa97d84014aefc26be0ec22ba614b8c2173061266014e705a52aece30"
+  },
+  {
+   "path": "landcover/N15E120.lcv",
+   "bytes": 215221,
+   "sha256": "ece19d82e122d36eb442cad31cee3251fe9ad7c6cd93876cf9795eb8dc9d19b3"
+  },
+  {
+   "path": "landcover/N15E121.lcv",
+   "bytes": 75021,
+   "sha256": "edb9a5af451a2e808632f650ee7325d5692feffa75bdad791f6804448c2739e4"
+  },
+  {
+   "path": "forest/N14E120.lbe",
+   "bytes": 1536580,
+   "sha256": "1a02201aee7acfddc280399837ef6a576be9f139349162e05230bcfec4c77850"
+  },
+  {
+   "path": "forest/N14E121.lbe",
+   "bytes": 3708288,
+   "sha256": "eb7ca457474072906d65f30329ff15df624bc90702b7718576d3967e86e7dd4f"
+  },
+  {
+   "path": "forest/N15E120.lbe",
+   "bytes": 2592189,
+   "sha256": "2fe3071ade0c50878f75a7f04d34f881e40fb19a18498e9f4aa4e64a596aa4e2"
+  },
+  {
+   "path": "forest/N15E121.lbe",
+   "bytes": 2919728,
+   "sha256": "8c6d5d62d7e763a65b9bf07961a2ffb0db34badbe75d4b558d387c7999d7f0c5"
+  },
+  {
+   "path": "forest/ATTRIBUTION.txt",
+   "bytes": 473,
+   "sha256": "79957228489115c2657280115017b161833cd9f2b56bbe61a6995f7c085c7bfc"
+  },
+  {
+   "path": "topo.pmtiles",
+   "bytes": 62742271,
+   "sha256": "c57b630f6cf1919302de0b53d0d89b77e6fa865f0737973903af195913d9379d"
+  }
+ ]
+}
