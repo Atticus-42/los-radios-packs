@@ -1,0 +1,24 @@
+{
+ "region": "masts-ph",
+ "name": "Philippines phone masts (OpenStreetMap)",
+ "kind": "masts",
+ "version": "2026-12-05",
+ "bbox": [
+  116.9,
+  4.5,
+  126.7,
+  21.2
+ ],
+ "files": [
+  {
+   "path": "masts/ph.json",
+   "bytes": 156390,
+   "sha256": "f56fa50d44076a821acf31db28dc309c87a2870dd148acf052a444e1949072a2"
+  },
+  {
+   "path": "masts/ATTRIBUTION.txt",
+   "bytes": 947,
+   "sha256": "35bf84211ec4ba771f3457f85fd91bb137c525f7d6a62a0e50f4e56ff2a8c34b"
+  }
+ ]
+}

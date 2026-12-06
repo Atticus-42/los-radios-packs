@@ -11,5 +11,10 @@ the binary .cel v1 format, sorted by network and latitude. No positions or value
 The "range" value is OpenCelliD's estimate of how far a tower's position may be off. It is not coverage, and the app
 never uses it as coverage.
 
+Extra cells, when the build note below counts them: Mozilla Location Service final cell export (March 2024),
+https://archive.org/details/MLS_Full_Cell_Export_Final, released into the public domain (Public Domain Mark 1.0,
+CC0). Only Philippine cells of Globe, Smart and DITO with two or more reports are added, and only where no cell of
+the same network is already in the pack within 300 m. A cell that OpenCelliD also lists keeps the OpenCelliD row.
+
 This pack is shared under the same licence, CC BY-SA 4.0.
-Built 2026-11-11 from the OpenCelliD Philippines export: 45523 towers.
+Built 2026-12-05 from the OpenCelliD Philippines export: 45523 towers, plus 77930 cells from the Mozilla Location Service final export (public domain).

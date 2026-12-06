@@ -1,0 +1,14 @@
+Phone mast positions in this pack (masts/ph.json)
+
+Source: OpenStreetMap, https://www.openstreetmap.org
+Credit: © OpenStreetMap contributors
+Licence: Open Database License (ODbL) 1.0, https://opendatacommons.org/licenses/odbl/1-0/
+
+Changes made by Los Radios: only telecom masts and towers inside the Philippines are kept; masts recorded for
+television, radio, microwave links, lighting or any other named use or owner are removed; the operator name, when
+present, is turned into the network code (Smart 515-03, Globe 515-02, DITO 515-66); positions are rounded to a
+millionth of a degree. A mast whose use is not recorded is kept and marked "unknown". No positions were moved.
+
+This extract is a database derived from OpenStreetMap and is shared under the same licence, ODbL 1.0. It is kept
+apart from the OpenCelliD tower file (cells-ph), which has its own licence.
+Built 2026-12-05 from OpenStreetMap data of 2026-12-05T16:26:36Z: 3278 masts.
