@@ -1,0 +1,122 @@
+{
+ "kind": "imagery",
+ "region": "n-luzon",
+ "version": "2026-12-07",
+ "source": "eox-s2cloudless-2016",
+ "format": "jpg",
+ "minzoom": 8,
+ "maxzoom": 14,
+ "tileSize": 256,
+ "bbox": [
+  119,
+  15,
+  123,
+  22
+ ],
+ "totalBytes": 195022609,
+ "attribution": "EOxCloudless https://cloudless.eox.at by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)",
+ "cells": [
+  {
+   "key": "N15E122",
+   "path": "N15E122.pmtiles",
+   "bytes": 5038059,
+   "sha256": "b1ba7d250b5bda0c0aa9e18f6ad8e68b50424566879a09fe6bf43e512b903c3b"
+  },
+  {
+   "key": "N16E119",
+   "path": "N16E119.pmtiles",
+   "bytes": 5139424,
+   "sha256": "81f56f128759556cc0afeaf7a3f87b5df58365dba425666f1a4fb1e416bbcd7f"
+  },
+  {
+   "key": "N16E120",
+   "path": "N16E120.pmtiles",
+   "bytes": 21438688,
+   "sha256": "e4662ef1dc47ccd9b1f13b7de9c4592c14a1e875347091f2b04d6bff451aace5"
+  },
+  {
+   "key": "N16E121",
+   "path": "N16E121.pmtiles",
+   "bytes": 27597018,
+   "sha256": "d39c9683d349f3c6ec7401f5d2969bc8bc2f0e079cd018e48c28763e3e0e67cc"
+  },
+  {
+   "key": "N16E122",
+   "path": "N16E122.pmtiles",
+   "bytes": 12806398,
+   "sha256": "785611934fb6005fb120540da5a4cb4231255a0de43ee62dda58307445843366"
+  },
+  {
+   "key": "N17E120",
+   "path": "N17E120.pmtiles",
+   "bytes": 18878447,
+   "sha256": "ed6d1672baa2fff67b0a9d90cc2afd1d27cae28c56157b0ed7a5b100fb2bdf41"
+  },
+  {
+   "key": "N17E121",
+   "path": "N17E121.pmtiles",
+   "bytes": 26506452,
+   "sha256": "e02adfb2befbda7465b726240ea78f51b16396e26eb56a8c8221dd5f59824a32"
+  },
+  {
+   "key": "N17E122",
+   "path": "N17E122.pmtiles",
+   "bytes": 14045138,
+   "sha256": "8d3d7d40f9719a63f20c0d623b7ab9cecb6ec732609658e74b0a3d76959ea130"
+  },
+  {
+   "key": "N18E120",
+   "path": "N18E120.pmtiles",
+   "bytes": 11491338,
+   "sha256": "b196e915f68b95a7829a51d2089f4b6d50e389ba29ec16fcbf8a911b29d0fa09"
+  },
+  {
+   "key": "N18E121",
+   "path": "N18E121.pmtiles",
+   "bytes": 15281055,
+   "sha256": "b69f34a0b5f5b1d89b8af4163f12cbdcbc02969efdc472cb7438ba284ddfdc82"
+  },
+  {
+   "key": "N18E122",
+   "path": "N18E122.pmtiles",
+   "bytes": 8783028,
+   "sha256": "877a05a8abce5147b95fca66a321a990d747d9c48df6ca434c75167537f13432"
+  },
+  {
+   "key": "N19E121",
+   "path": "N19E121.pmtiles",
+   "bytes": 7690665,
+   "sha256": "ba4d45502061900e0053f1e0dfc463765579a3aab7ce50b7072d9494e8551dba"
+  },
+  {
+   "key": "N19E122",
+   "path": "N19E122.pmtiles",
+   "bytes": 3714921,
+   "sha256": "0bc1f8b85089ae3cbc18bb5330e0b1711b9d194376876c7ac88f5345f10f6797"
+  },
+  {
+   "key": "N20E121",
+   "path": "N20E121.pmtiles",
+   "bytes": 4356935,
+   "sha256": "59f9f6e49748cc895821a45a7a83834cc598eda354102c7428ed09a0dd97e01b"
+  },
+  {
+   "key": "N20E122",
+   "path": "N20E122.pmtiles",
+   "bytes": 3074990,
+   "sha256": "0a86f2b6227eb3ef6742de8bb204e2f92fa10b93386832babfd88b22e7102b8e"
+  },
+  {
+   "key": "N21E120",
+   "path": "N21E120.pmtiles",
+   "bytes": 2880017,
+   "sha256": "a94d1681825bb137672bc59c0f5c76c89b46b17d5a3e5d90d343985074a21ff0"
+  },
+  {
+   "key": "N21E121",
+   "path": "N21E121.pmtiles",
+   "bytes": 6300036,
+   "sha256": "134a5af1bf72981ef5d166075a3b4b58c455c2e5faab22fe7cfd5393db9105dc"
+  }
+ ]
+}
