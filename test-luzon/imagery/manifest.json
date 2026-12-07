@@ -1,21 +1,27 @@
 {
  "kind": "imagery",
  "region": "test-luzon",
- "version": "2026-11-27",
+ "version": "2026-12-07",
  "source": "eox-s2cloudless-2016",
  "format": "jpg",
  "minzoom": 8,
  "maxzoom": 14,
  "tileSize": 256,
  "bbox": [
-  120,
+  119,
   14,
   122,
   16
  ],
- "totalBytes": 80139972,
+ "totalBytes": 87442078,
  "attribution": "EOxCloudless https://cloudless.eox.at by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)",
  "cells": [
+  {
+   "key": "N14E119",
+   "path": "N14E119.pmtiles",
+   "bytes": 1672912,
+   "sha256": "b9d98b6226076959afe0b9e5e1a926864ad10078a94daac5a1e00600fc36a9fa"
+  },
   {
    "key": "N14E120",
    "path": "N14E120.pmtiles",
@@ -27,6 +33,12 @@
    "path": "N14E121.pmtiles",
    "bytes": 20216141,
    "sha256": "445e7ca35bcd31e9be288b200d2a3b762c351d101eb802fced6ec07438e405fd"
+  },
+  {
+   "key": "N15E119",
+   "path": "N15E119.pmtiles",
+   "bytes": 5629194,
+   "sha256": "e108c5d66e12a9ab4dd03b365f400bca9bff870baf97e26dfedd9b05fa8fcc16"
   },
   {
    "key": "N15E120",
