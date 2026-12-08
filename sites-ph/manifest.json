@@ -1,0 +1,24 @@
+{
+ "region": "sites-ph",
+ "name": "Philippines operator cell sites (Smart and Globe, Luzon)",
+ "kind": "sites",
+ "version": "2026-12-08",
+ "bbox": [
+  116.9,
+  4.5,
+  126.7,
+  21.2
+ ],
+ "files": [
+  {
+   "path": "sites/ph.json",
+   "bytes": 1447281,
+   "sha256": "eecc7458fffafccd44673e364bb6852b468072f0b04ce9da27b18d5091f2d08f"
+  },
+  {
+   "path": "sites/ATTRIBUTION.txt",
+   "bytes": 1041,
+   "sha256": "1013c50fd91617f29f47e189226b23136bcf6574f41f9d64f807fdfc77c8ecdf"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+Smart and Globe cell site lists, Luzon (sites/ph.json)
+
+Source: the Smart and Globe cell site lists of 2019 to 2021 supplied to the project (Smart: on-air, active sectors;
+Globe: GSM cells with antenna heights).
+Credit: Cell site positions, sector directions and heights: Smart and Globe site lists (2019 to 2021).
+
+What is kept: for each site, its position rounded to a millionth of a degree, its network (Smart 515-03, Globe 515-02),
+whether it is an indoor system, the antenna height where the list gives one, and for each sector its direction and the
+2G and 4G bands. Planned, inactive and 3G-only entries are removed. Only sites in Luzon (NCR, CAR, Regions I, II, III,
+IV-A, IV-B and V) are kept.
+
+What is left out: cell names, site names and tags, addresses, area and cell identifiers, vendors, antenna models, tilts
+and project fields. No positions were moved.
+
+This file is kept apart from the OpenCelliD tower file (cells-ph) and the OpenStreetMap mast file (masts-ph), which
+have their own licences.
+Built 2026-12-08: 13575 sites.
