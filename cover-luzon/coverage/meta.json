@@ -1,0 +1,54 @@
+{
+ "format": "LCOV1",
+ "built": "2026-12-11",
+ "tier": "low",
+ "phoneHeightM": 1.5,
+ "engine": {
+  "radials": 360,
+  "stepM": 90,
+  "gridPx": 256,
+  "quickRadials": 180,
+  "quickStepM": 180
+ },
+ "towerPacks": {
+  "cells": {
+   "version": "2026-12-05",
+   "built": "2026-12-05"
+  },
+  "masts": {
+   "version": "2026-12-05",
+   "built": "2026-12-05"
+  },
+  "sites": {
+   "version": "2026-12-08",
+   "built": "2026-12-08"
+  }
+ },
+ "sites": {
+  "smart": 28637,
+  "globe": 25620,
+  "dito": 1488
+ },
+ "credits": [
+  "Terrain: GEDTM30, OpenGeoHub (CC BY 4.0), Yilmaz et al., PeerJ e19673.",
+  "Land cover: ESA WorldCover 2021 (CC BY 4.0).",
+  "Towers: OpenCelliD (CC BY-SA 4.0), OpenStreetMap contributors (ODbL), and the Smart and Globe site lists.",
+  "Model: Longley-Rice (ITM, NTIA), typical settings; an estimate, never a measurement."
+ ],
+ "failed": {
+  "smart": {
+   "sites": 0,
+   "reach": 0
+  },
+  "globe": {
+   "sites": 0,
+   "reach": 0
+  },
+  "dito": {
+   "sites": 0,
+   "reach": 0
+  }
+ },
+ "failedSites": 0,
+ "failedReach": 0
+}
