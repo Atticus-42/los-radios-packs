@@ -23,9 +23,14 @@
       #boot .bt { font-size: 16px; line-height: 1.25; color: var(--ink); text-align: center; }
       #boot .bc { font-family: var(--font-mono); font-size: 9px; letter-spacing: 1.2px; color: var(--sub); white-space: nowrap; }
       [data-mode="red"] #boot .bc { color: var(--ink); }
+      /* Shown only when the app's code has not started; red on black if even the theme is missing. */
+      #boot .bs { display: flex; flex-direction: column; align-items: center; gap: 12px; margin-bottom: 24px; }
+      #boot .bs[hidden] { display: none; }
+      #boot .bs p { font-size: 16px; line-height: 1.25; text-align: center; color: var(--ink, red); }
+      #boot .bs button { min-height: 56px; padding: 0 28px; border: 0; border-radius: 0; font: inherit; font-size: 18px; font-weight: 700; letter-spacing: 1px; background: var(--btn, red); color: var(--btnInk, black); }
     </style>
-    <script type="module" crossorigin src="/los-radios-packs/app/assets/index-CJZTBfhb.js"></script>
-    <link rel="stylesheet" crossorigin href="/los-radios-packs/app/assets/index-ByRK-HOk.css">
+    <script type="module" crossorigin src="/los-radios-packs/app/assets/index-DVyHzc1B.js"></script>
+    <link rel="stylesheet" crossorigin href="/los-radios-packs/app/assets/index-Bj4UoQZq.css">
   </head>
   <body style="background:#000000">
     <!-- The opening screen while the app's code loads; the app shows the same screen once it runs and then removes this (main.ts). -->
@@ -47,8 +52,11 @@
         <p class="bw">Los Radios</p>
         <p class="bt">Radio line of sight, offline.</p>
       </div>
+      <div class="bs" hidden><p role="status"></p><button type="button" onclick="location.reload()">TRY AGAIN</button></div>
       <p class="bc">BANDWIDTH BROTHERS · SOAC 52-2026</p>
     </div>
+    <!-- A start that sticks: after 20 s without the app, say so and offer a fresh start. The app removes all of this once it runs. -->
+    <script>setTimeout(function(){var b=document.getElementById('boot');if(!b)return;var s=b.querySelector('.bs');b.removeAttribute('aria-hidden');s.hidden=false;s.querySelector('p').textContent='This is taking longer than usual.'},20000)</script>
     <script>requestAnimationFrame(function(){requestAnimationFrame(function(){window.__losBootAt=performance.now()})})</script>
     <div id="app"></div>
   </body>
