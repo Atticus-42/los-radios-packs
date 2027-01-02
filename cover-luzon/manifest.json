@@ -2,7 +2,7 @@
  "region": "cover-luzon",
  "name": "Phone coverage, Luzon (precomputed)",
  "kind": "coverage",
- "version": "2027-01-01",
+ "version": "2027-01-02",
  "bbox": [
   119.5,
   12.5,
@@ -12,33 +12,33 @@
  "files": [
   {
    "path": "coverage/meta.json",
-   "bytes": 1047,
-   "sha256": "37cab85ad92b370bd4b32e4ab690b6f3a3617b518284c017ebcd62a9b51dbfc9"
+   "bytes": 2021,
+   "sha256": "6e77460fa07e40b6378bc70f8eea38de30872fe16954feeee9bab9588d3791ef"
   },
   {
    "path": "coverage/smart/main/N12E120.lcc",
-   "bytes": 12489,
-   "sha256": "a021b7070182c5e2ff5c5f50651886ee043f25517ca518952490f8978a4f2e4e"
+   "bytes": 12491,
+   "sha256": "0714a05c72eaa18d88de9f6defe5f19bb67df58575165b1bfeb66b8ddeb794fc"
   },
   {
    "path": "coverage/smart/main/N12E121.lcc",
-   "bytes": 23103,
-   "sha256": "452a45a43054ce0c3dcfd344fbbf9f57518005440c23d7b8cd97fc61026f0d91"
+   "bytes": 22848,
+   "sha256": "fbddeca9207bfc6b67cc9943363413b81833bd1c0cd220da66e1a6e072428830"
   },
   {
    "path": "coverage/smart/main/N12E122.lcc",
-   "bytes": 11036,
-   "sha256": "997a62ac74520dbdb70626a1679a6393c1027ba1e0912b3c75b4d65849bc45e2"
+   "bytes": 10817,
+   "sha256": "99cd9271ccf86f17455cdd7458822225820552a7f82e65335f07883f5dfbba38"
   },
   {
    "path": "coverage/smart/main/N12E123.lcc",
-   "bytes": 24003,
-   "sha256": "6f26b48e89b2d6488644be48196a2efc257c1f349e24b059873650e34127062a"
+   "bytes": 24491,
+   "sha256": "fa5a76e45adbecdc27b46880a7fb9538cf889621b95c1131f8ed2229877f603c"
   },
   {
    "path": "coverage/smart/main/N12E124.lcc",
-   "bytes": 22891,
-   "sha256": "ba186b9c85cf14b3901be8aa04a8ce60db49c8b4553d5cb2fba3924dbce3c046"
+   "bytes": 22103,
+   "sha256": "a76e1dd048530fd9d10880f1e162f7e0e15f4a9cee453618c867ce74cb5f3792"
   },
   {
    "path": "coverage/smart/main/N13E120.lcc",
@@ -197,23 +197,23 @@
   },
   {
    "path": "coverage/smart/reach/N12E121.lcc",
-   "bytes": 10938,
-   "sha256": "bdb65c410bf649ead238271fc0303efe3932426e6213b5af4259c59315bdc501"
+   "bytes": 10752,
+   "sha256": "6e4df6fab11f0ba8c531b7e37938f66035db326ff3612637b30e0e373999ae56"
   },
   {
    "path": "coverage/smart/reach/N12E122.lcc",
-   "bytes": 6703,
-   "sha256": "4cc19a5944f6d89a822bf21a3dfd28e06b04bf9b7cc326af153aba680e5871c7"
+   "bytes": 6421,
+   "sha256": "85b64e3f6f6ebc58cb92becda2832608f41b7a9f642e0725b81921ce7aef2db3"
   },
   {
    "path": "coverage/smart/reach/N12E123.lcc",
-   "bytes": 12493,
-   "sha256": "7e3c77076714795a52796812bd9c50d6ed0ec5c581bbb20aaa913b5d74e437f3"
+   "bytes": 12526,
+   "sha256": "73b62c71819be490f45a70a2efcd7327195bdf4162a09f3e44474a27fc45dd1b"
   },
   {
    "path": "coverage/smart/reach/N12E124.lcc",
-   "bytes": 9239,
-   "sha256": "47b96d0a953b14b0aac24faf4971e2384a645fb6b7467f961d86036b0762cb00"
+   "bytes": 8922,
+   "sha256": "4b4a0d64c44bd289c952ced16d92e978543c93a0f6e2cfd1ee205943b48831f7"
   },
   {
    "path": "coverage/smart/reach/N13E120.lcc",
@@ -237,8 +237,8 @@
   },
   {
    "path": "coverage/smart/reach/N13E124.lcc",
-   "bytes": 5440,
-   "sha256": "fe6af91ca481013eaedf4e9de3bceeca4eaffa6c29e0e49edd779ba63f42607c"
+   "bytes": 5291,
+   "sha256": "f83307788eb7362bbadab7964d9cb080a1289e423d879f6e70b29fa3b9ad78ea"
   },
   {
    "path": "coverage/smart/reach/N14E120.lcc",
@@ -372,23 +372,23 @@
   },
   {
    "path": "coverage/globe/main/N12E121.lcc",
-   "bytes": 23143,
-   "sha256": "a637e6ba74d2b68593a0911bee2977a5fe7c947c729db6271e97d5a65e1f5d4e"
+   "bytes": 22893,
+   "sha256": "0e65ee2bfa1e0b42f5814d30c2f9e675c0833d86b39f04833603458b9945c4e4"
   },
   {
    "path": "coverage/globe/main/N12E122.lcc",
-   "bytes": 11517,
-   "sha256": "9519e298601560152dd14eb5eac0ca4be410b96257287ca3a0099e35142ec21b"
+   "bytes": 11026,
+   "sha256": "414e4a243d5f8d027a6cb77cf835789093f2e408c6d6a90f085d2a7b8e116811"
   },
   {
    "path": "coverage/globe/main/N12E123.lcc",
-   "bytes": 23592,
-   "sha256": "fb1f893152a5ad08311e69e96bd88a2c4ff4fca6c66e5995f9f5a829f1c13706"
+   "bytes": 24165,
+   "sha256": "8d28422e8eddd62c3b23b63c6a8e39a9dbc2e957b64a57709e4a792c0525d3f5"
   },
   {
    "path": "coverage/globe/main/N12E124.lcc",
-   "bytes": 22967,
-   "sha256": "dddfc6583a0ece56cd406a9d63c84b6f44df97f17343af7892cc812d70aebe75"
+   "bytes": 21410,
+   "sha256": "6b92fc8bab00f366bc9568bbc0031f2347bd7ed517ad1b74b8e4e7f6cc57f1fe"
   },
   {
    "path": "coverage/globe/main/N13E120.lcc",
@@ -542,28 +542,28 @@
   },
   {
    "path": "coverage/globe/reach/N12E120.lcc",
-   "bytes": 3561,
-   "sha256": "4469f64e795da288c4b17d482aa60709d005cee8184046e4953b9627f3217cbc"
+   "bytes": 3568,
+   "sha256": "0351dba883a07443ea26750b8a118e576ee2bc901fd2e3399db8cbf6b72d458b"
   },
   {
    "path": "coverage/globe/reach/N12E121.lcc",
-   "bytes": 8937,
-   "sha256": "3dd0cde13bc1336cabf11327c8c9d4e0cb00614074920bd2fb18547eb895b761"
+   "bytes": 8814,
+   "sha256": "a4be8398c18eee1bb6270685a76e13912d2e60fb835066f89e4fb360d4ab5017"
   },
   {
    "path": "coverage/globe/reach/N12E122.lcc",
-   "bytes": 5304,
-   "sha256": "5d776f4293685757495c8ad9062027fa6650ec6a26f9d6e836c30e6a3e4fdccb"
+   "bytes": 4875,
+   "sha256": "4cc538f29983e6389d490d47c9c855f5f574132d641a2c372a62a2e5f2ac8b3d"
   },
   {
    "path": "coverage/globe/reach/N12E123.lcc",
-   "bytes": 9015,
-   "sha256": "91b3bf27254c49c497cce653e9304e9643ce7604722228ef95f6cce111579163"
+   "bytes": 8886,
+   "sha256": "acbfa959fef55fad4480b69864eaf7cd90c39dc8abe73dc479f0194983dac364"
   },
   {
    "path": "coverage/globe/reach/N12E124.lcc",
-   "bytes": 8500,
-   "sha256": "cc65458352bfcf04a8ba53ec4dfa76e5ee4d76b783be39e48511a65ac503f056"
+   "bytes": 8256,
+   "sha256": "b6ea0b48f307119a65b329b55bcc29e63bc7f983736d21dcdc92469efe1660e1"
   },
   {
    "path": "coverage/globe/reach/N13E120.lcc",
@@ -587,8 +587,8 @@
   },
   {
    "path": "coverage/globe/reach/N13E124.lcc",
-   "bytes": 3733,
-   "sha256": "0c88ddbeb59f73a9bf55837927dd9e60132a92901aa35beb49086106a7777dab"
+   "bytes": 3621,
+   "sha256": "48a365f785fefc27a09aefaa55a997e8255172bf99e3ea069073c2baacf031e3"
   },
   {
    "path": "coverage/globe/reach/N14E120.lcc",
@@ -737,8 +737,8 @@
   },
   {
    "path": "coverage/dito/main/N12E124.lcc",
-   "bytes": 1781,
-   "sha256": "55e5bae393980b45348169155edf3332c139b6d3240f96cf7f8363a781d49f0a"
+   "bytes": 1702,
+   "sha256": "17ea7658c62042a35941320b6c015e83e5c4a714707e0575245e45e51150ebf6"
   },
   {
    "path": "coverage/dito/main/N13E120.lcc",
@@ -907,13 +907,13 @@
   },
   {
    "path": "coverage/dito/reach/N12E123.lcc",
-   "bytes": 377,
-   "sha256": "2689b721e24f5aaf91d384c9015b862489b31fca4122002c1326ac428f0f95c0"
+   "bytes": 319,
+   "sha256": "13b3009f911d734f08f54d949151d8b2ecaf10b1ecfa5adf263b8af2814b773f"
   },
   {
    "path": "coverage/dito/reach/N12E124.lcc",
-   "bytes": 1098,
-   "sha256": "037d0f718a045226098acbe491b31ffba3595ab81007151e942b0244d038e696"
+   "bytes": 745,
+   "sha256": "5138451536589a2277667bb4051f7bad7c3e8d42e6dd3cdba05e0cd1a2c1f1e7"
   },
   {
    "path": "coverage/dito/reach/N13E120.lcc",

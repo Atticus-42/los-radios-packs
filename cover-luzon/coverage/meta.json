@@ -1,7 +1,7 @@
 {
  "format": "LCOV1",
  "builder": 6,
- "built": "2027-01-01",
+ "built": "2027-01-02",
  "tier": "low",
  "phoneHeightM": 1.5,
  "engine": {
@@ -30,12 +30,35 @@
   "globe": 25620,
   "dito": 1488
  },
+ "modelled": {
+  "smart": 39697,
+  "globe": 40530,
+  "dito": 2317
+ },
  "credits": [
   "Terrain: GEDTM30, OpenGeoHub (CC BY 4.0), Yilmaz et al., PeerJ e19673.",
   "Land cover: ESA WorldCover 2021 (CC BY 4.0).",
   "Towers: OpenCelliD (CC BY-SA 4.0), OpenStreetMap contributors (ODbL), and the Smart and Globe site lists.",
   "Model: Longley-Rice (ITM, NTIA), typical settings; an estimate, never a measurement."
  ],
+ "tileLimits": {
+  "N12E121": [
+   "Visayas and Mindanao have fewer recorded towers, so this map may miss places with signal.",
+   "Trees are not counted on Visayas and Mindanao yet, so signal under forest can be weaker than shown."
+  ],
+  "N12E122": [
+   "Visayas and Mindanao have fewer recorded towers, so this map may miss places with signal.",
+   "Trees are not counted on Visayas and Mindanao yet, so signal under forest can be weaker than shown."
+  ],
+  "N12E123": [
+   "Visayas and Mindanao have fewer recorded towers, so this map may miss places with signal.",
+   "Trees are not counted on Visayas and Mindanao yet, so signal under forest can be weaker than shown."
+  ],
+  "N12E124": [
+   "Visayas and Mindanao have fewer recorded towers, so this map may miss places with signal.",
+   "Trees are not counted on Visayas and Mindanao yet, so signal under forest can be weaker than shown."
+  ]
+ },
  "failed": {
   "smart": {
    "sites": 0,
